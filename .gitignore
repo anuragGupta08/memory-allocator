@@ -1,0 +1,31 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+
+# Build directories
+build/
+build-msvc/
+out/
+x64/
+Debug/
+Release/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+.ninja_deps
+.ninja_log
+
+# Compiled files
+*.exe
+*.obj
+*.o
+*.lib
+*.a
+*.dll
+*.pdb
+*.ilk
+*.log
